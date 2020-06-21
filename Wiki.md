@@ -6,7 +6,7 @@
 - Save our Ship Creation Kit (https://steamcommunity.com/sharedfiles/filedetails/?id=2105531392)
 - Rimworld 1.1 with dev mode activated (Options > Development mode)
 
-## **[OPTIONAL]** Recommended mods for compatibility
+### **[OPTIONAL]** Recommended mods for compatibility
 
 - Save our Ship 2 - Extensions (https://steamcommunity.com/workshop/filedetails/?id=2125698178)
 - Astra Militarum Imperial Guard Core Mod v2.06 (https://steamcommunity.com/workshop/filedetails/?id=771341092)
