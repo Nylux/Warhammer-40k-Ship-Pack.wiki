@@ -70,7 +70,7 @@ A popup appears allowing you to **type in the pawn def name you found from the**
 
 - Next, you should see the  **\<combatPoints\> 0 </combatPoints\>** line. This indicates how powerful your ship is. I'll copy paste a part of the wiki info on it : "_A Small Turret is worth 10, and a Large Turret is worth 30. Add up the total power by multiplying the number of Small Turrets by 10 and Large Turrets by 30_" This should give you a rough idea of how to find your ship's combatPoints value. Calculate it and replace the 0 with whatever value you found.
 
-- Finally, you should see a **\<cargoValue\> 0 _</cargoValue\>** line. This indicates the value of the items the ship is going to be transporting in the cargo regions you added. Again, I'll copy paste info from the wiki : "_100 isn't worth much, 10000 is a massive amount. Somewhere in between those numbers is a good bet, usually lower than 2000._". Once again, replace the 0 with whatever value you see fit.
+- Finally, you should see a **\<cargoValue\> 0 </cargoValue\>** line. This indicates the value of the items the ship is going to be transporting in the cargo regions you added. Again, I'll copy paste info from the wiki : "_100 isn't worth much, 10000 is a massive amount. Somewhere in between those numbers is a good bet, usually lower than 2000._". Once again, replace the 0 with whatever value you see fit.
 
 
 ## Step 5 : Testing
