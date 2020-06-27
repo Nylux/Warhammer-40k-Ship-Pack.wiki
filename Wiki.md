@@ -75,9 +75,38 @@ A popup appears allowing you to **type in the pawn def name you found from the**
 
 ## Step 5 : Testing
 
-WIP.
+Testing is optional, although **strongly recommended**.
+If you intend to share your ship, please make sure it is at least in working order. :v
 
-## Step 6 : Contact
+In order to test your ship, we are going to make it so that the only enemy ship that exists is yours, so that it has a 100% chance of spawning regardless of your ship's strength and value.
+To Achieve this you'll first have to navigate to the following folder :
+
+- #### For **Steam Installation**
+
+"_C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\1909914131\1.1\Defs\Misc_"
+
+
+- #### Non steam 
+
+If you're using a **non steam version** of RimWorld, I won't blame you, it's expensive but consider buying it when you get some money on the side, Tynan deserves it. Back to the subject at hand, you will find the wanted folder in your Save Our Ship's mod folder, in Mods.
+
+"_RimWorld\Mods\SaveOurShip2.21.6\1.1\Defs\Misc_"
+
+
+Once you're in that specific folder, you will notice a "**ShipDefs**" folder. Copy it wherever you want, as a **backup**.
+Now that you backed up that folder, inside of it, you should put your ship's XML file, and **only** your ship's XML file.
+
+
+Now **restart** the game if it was already running.
+Get into a space map, it can be from your actual "playing" save (**although I don't recommend it**, bugs and all that) or from a save you'll make specifically for testing. Once you're in space, just **place a Ship Bridge** down and click on "**Spawn Enemy Ship**". After a short freeze, you should be face to face with your ship. You can, as if you were playing, attack it, or board it, to check the interior and make sure everything is running smooth.
+
+
+The only bug I've came across so far was due to an **incorrect PawnKindDef** (non standard pawn spawner), so if you used one and notice problems, **double check that you spelled the PawnKindDef correctly**.
+
+
+If for some reason, you notice something wrong, or want to change something, remember that you will have to **jump back to Step 3**, and generate a **new XML file** !
+
+## Step 6 : Share Contact
 
 Well there you go, you're done, your own ship is now ready !
 You can share it with us over on discord (https://discord.gg/BwAxfe) or by PM'ing it to me (Nylux#0666)
